@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Brittany 👋
 
-<!--
-**assistancebybri-bit/Assistancebybri-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Healthcare Data & AI
 
-Here are some ideas to get you started:
+I turn healthcare workflows into smart, human-friendly tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a healthcare administration professional with hands-on experience in **prior authorization, claims, Epic and HR operations**, and 4+ years of remote work. Now I design and build AI-powered apps on **ServiceNow** and with **Claude**.
+
+- 🎓 M.S. Healthcare Administration, Compliance & Policies (University of Phoenix, May 2027)
+- 🤖 Alumni, RiseUp with ServiceNow, Advanced AI Foundations Cohort
+- 📍 Madison, WI · open to remote
+
+---
+
+### 🚀 Featured projects
+
+**AngelCare — Healthcare Prior Authorization Management**  
+A ServiceNow App Engine application built by our RiseUp team to manage healthcare prior authorization requests. I proposed the initial concept, drawing on my years doing prior authorization work.  
+`ServiceNow App Engine` `Workflow management` `Prior authorization`
+
+**[Mind Space — a personal life OS](https://github.com/assistancebybri-bit/Mind-Space-Demo)**  
+An all-in-one dashboard I designed and built with Claude as my AI collaborator, and use every day. It covers to-dos, moods, books, budgets and a debt payoff planner, plus a job-search tracker, Western and Vedic astrology charts and a guided chakra flow. The demo uses sample data only.  
+`AI-assisted build` `HTML · CSS · JavaScript` `API integrations` `QA & debugging`
+
+---
+
+### 🧰 What I bring
+
+| Healthcare operations | Systems & data | AI & building | People & compliance |
+|---|---|---|---|
+| Prior authorization | Epic (patient record merges) | Directing AI to build apps | HR operations |
+| Eligibility verification | ServiceNow App Engine | Prompt design | Payroll for 200+ employees |
+| Medical necessity review | Workflow management | Testing & debugging | FMLA, leave & benefits |
+| Claims processing | Data integrity | API integrations | Remote support |
+
+---
+
+### 🛠️ Building in public
+
+I keep improving Mind Space and log every upgrade in its [changelog](https://github.com/assistancebybri-bit/Mind-Space-Demo/blob/main/CHANGELOG.md). Next up: the **Mind Space 2.0** redesign, then a real app with logins so others can make their own.
+
+### 📫 Contact
+
+[Email](mailto:Assistancebybri@gmail.com) · [LinkedIn](https://linkedin.com/in/brittany-b-192811429)
