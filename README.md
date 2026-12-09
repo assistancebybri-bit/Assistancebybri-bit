@@ -2,12 +2,15 @@
 
 ### Healthcare Data & AI
 
-I turn healthcare workflows into smart, human-friendly tools.
+I'm learning to turn healthcare workflows into smart, human-friendly tools.
 
-I'm a healthcare administration professional with hands-on experience in **prior authorization, claims, Epic and HR operations**, and 4+ years of remote work. Now I design and build AI-powered apps on **ServiceNow** and with **Claude**.
+I'm a healthcare administration professional with hands-on experience in **prior authorization, claims, Epic and HR operations**, and 4+ years of remote work.
+
+I'm **self-taught and still learning** to build apps, on **ServiceNow** and with AI tools like **Claude**. I learn best by building real things I actually use, and I share my progress here as I go.
 
 - 🎓 M.S. Healthcare Administration, Compliance & Policies (University of Phoenix, May 2027)
 - 🤖 Alumni, RiseUp with ServiceNow, Advanced AI Foundations Cohort
+- 🛠️ In progress: ServiceNow **Certified System Administrator (CSA)** and **Certified Application Developer (CAD)**
 - 📍 Madison, WI · open to remote
 
 ---
