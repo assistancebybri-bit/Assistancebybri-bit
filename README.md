@@ -37,7 +37,7 @@ An all-in-one dashboard I designed and built with Claude as my AI collaborator, 
 
 ### 🛠️ Building in public
 
-I keep improving Mind Space and log every upgrade in its [changelog](https://github.com/assistancebybri-bit/Mind-Space-Demo/blob/main/CHANGELOG.md). **Mind Space 2.0** just shipped: a bold new look, five rooms and morning and evening rituals. Next up: a guided meditation space, a monthly recap, and then a real app with logins so others can make their own.
+I keep improving Mind Space and log every upgrade in its [changelog](https://github.com/assistancebybri-bit/Mind-Space-Demo/blob/main/CHANGELOG.md). **Mind Space 2.0** just shipped: a bold new look, five rooms and morning and evening rituals. Latest: a guided breathing space and a monthly "Wrapped" recap. Next up: a real app with logins so others can make their own.
 
 ### 📫 Contact
 
