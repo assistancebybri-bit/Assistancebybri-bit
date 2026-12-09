@@ -41,4 +41,4 @@ I keep improving Mind Space and log every upgrade in its [changelog](https://git
 
 ### 📫 Contact
 
-[Email](mailto:Assistancebybri@gmail.com) · [LinkedIn](https://linkedin.com/in/brittany-b-192811429)
+🌐 [Portfolio](https://assistancebybri-bit.github.io) · [Email](mailto:Assistancebybri@gmail.com) · [LinkedIn](https://linkedin.com/in/brittany-b-192811429)
