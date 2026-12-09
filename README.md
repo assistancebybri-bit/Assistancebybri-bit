@@ -19,7 +19,7 @@ A ServiceNow App Engine application built by our RiseUp team to manage healthcar
 `ServiceNow App Engine` `Workflow management` `Prior authorization`
 
 **[Mind Space — a personal life OS](https://github.com/assistancebybri-bit/Mind-Space-Demo)**  
-An all-in-one dashboard I designed and built with Claude as my AI collaborator, and use every day. It covers to-dos, moods, books, budgets and a debt payoff planner, plus a job-search tracker, Western and Vedic astrology charts and a guided chakra flow. The demo uses sample data only.  
+A reflection of my mind: how I see the world and what works for me, all in one place. I designed it and built it with Claude as my AI collaborator, and use it every day ([the story behind it](https://github.com/assistancebybri-bit/Mind-Space-Demo/blob/main/STORY.md)). It covers to-dos, moods, books, budgets and a debt payoff planner, plus a job-search tracker, Western and Vedic astrology charts and a guided chakra flow. The demo uses sample data only.  
 `AI-assisted build` `HTML · CSS · JavaScript` `API integrations` `QA & debugging`
 
 ---
