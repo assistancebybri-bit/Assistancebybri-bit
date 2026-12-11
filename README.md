@@ -40,7 +40,7 @@ An all-in-one dashboard built around how I think: career, money, learning and we
 
 ### 🛠️ Building in public
 
-I keep improving Mind Space and log every upgrade in its [changelog](https://github.com/assistancebybri-bit/Mind-Space-Demo/blob/main/CHANGELOG.md). **Mind Space 2.0** just shipped: a bold new look, five rooms and morning and evening rituals. Latest: a guided breathing space and a monthly "Wrapped" recap. Next up: a real app with logins so others can make their own.
+I keep improving Mind Space and log every upgrade in its [changelog](https://github.com/assistancebybri-bit/Mind-Space-Demo/blob/main/CHANGELOG.md). **Mind Space 3.0** just shipped: it's now a real, installable app built with Next.js, Supabase and Vercel, with its own sign-in, row-level security and offline mode. Before that, Mind Space 2.0 brought a bold new look, five rooms, morning and evening rituals, a guided breathing space and a monthly "Wrapped" recap. Next up: email and calendar sync, then AI features.
 
 ### 📫 Contact
 
